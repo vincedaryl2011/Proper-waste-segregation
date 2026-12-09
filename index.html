@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TrashSmart | Proper Waste Segregation</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f8f2;
+    color: #263b2c;
+    line-height: 1.6;
+}
+
+header {
+    background: #176b3a;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #b8edbd;
+}
+
+.hero {
+    background: linear-gradient(
+        rgba(12, 66, 34, 0.75),
+        rgba(12, 66, 34, 0.75)
+    ), url("https://images.unsplash.com/photo-1532996122724-e3c354a0b15b?w=1600")
+    center/cover;
+    color: white;
+    text-align: center;
+    padding: 110px 20px;
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 19px;
+    max-width: 650px;
+    margin: auto;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 25px;
+    background: #a6df78;
+    color: #174b29;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+section {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 32px;
+    color: #176b3a;
+    margin-bottom: 15px;
+}
+
+.intro {
+    max-width: 800px;
+    margin: auto;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+}
+
+.card .icon {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    margin-bottom: 10px;
+    color: #176b3a;
+}
+
+.green { border-top: 6px solid #299b55; }
+.blue { border-top: 6px solid #318bd0; }
+.black { border-top: 6px solid #555; }
+.red { border-top: 6px solid #df5555; }
+
+.tips {
+    background: #e4f1e3;
+}
+
+.tips ul {
+    max-width: 700px;
+    margin: 25px auto;
+    text-align: left;
+}
+
+.tips li {
+    margin: 12px 0;
+}
+
+.quiz {
+    background: white;
+    max-width: 650px;
+    margin: 30px auto 0;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.quiz button {
+    padding: 12px 20px;
+    margin: 8px;
+    border: none;
+    border-radius: 8px;
+    background: #176b3a;
+    color: white;
+    cursor: pointer;
+}
+
+.quiz button:hover {
+    background: #299b55;
+}
+
+#result {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+footer {
+    background: #124b2b;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+
+@media(max-width: 600px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        margin-top: 12px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">🌱 TrashSmart</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#categories">Segregation</a>
+        <a href="#tips">Tips</a>
+        <a href="#quiz">Quiz</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>Act Green, Keep It Clean!</h1>
+    <p>
+        Let us protect our environment by planting trees, reducing waste, keeping our surroundings clean, and taking action today for a greener and healthier tomorrow.” 🌱🌍
+
+
+    </p>
+    <a href="#categories" class="btn">Learn More</a>
+</div>
+
+<section id="about">
+    <h2>Why Is Waste Segregation Important?</h2>
+    <p class="intro">
+        Waste segregation is important because it keeps our environment clean, reduces pollution, and makes recycling easier. It also helps protect our health and create a cleaner, greener future. 🌱
+    </p>
+</section>
+
+<section id="categories">
+    <h2>Know Your Waste Categories</h2>
+    <p>Always separate your trash according to its classification.</p>
+
+    <div class="cards">
+
+        <div class="card green">
+            <div class="icon">🍃</div>
+            <h3>Biodegradable</h3>
+            <p>Waste that naturally decomposes.</p>
+            <p><b>Examples:</b> Fruit peels, vegetable scraps,
+            leftover food and dry leaves.</p>
+            <p><b>Proper disposal:</b> Compost suitable organic waste.</p>
+        </div>
+
+        <div class="card blue">
+            <div class="icon">♻️</div>
+            <h3>Recyclable</h3>
+            <p>Materials that can be processed and reused.</p>
+            <p><b>Examples:</b> Clean paper, cardboard,
+            glass bottles and accepted plastic containers.</p>
+            <p><b>Proper disposal:</b> Clean, dry and place in
+            designated recycling containers.</p>
+        </div>
+
+        <div class="card black">
+            <div class="icon">🗑️</div>
+            <h3>Residual</h3>
+            <p>Waste that cannot be composted or recycled
+            through available facilities.</p>
+            <p><b>Examples:</b> Used tissues, sanitary waste
+            and contaminated packaging.</p>
+            <p><b>Proper disposal:</b> Place in designated
+            residual waste containers.</p>
+        </div>
+
+        <div class="card red">
+            <div class="icon">⚠️</div>
+            <h3>Hazardous</h3>
+            <p>Waste that may harm people or the environment.</p>
+            <p><b>Examples:</b> Batteries, chemicals,
+            fluorescent lamps and some electronic waste.</p>
+            <p><b>Proper disposal:</b> Keep separate and bring
+            to authorized collection facilities.</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="tips" id="tips">
+    <h2>Proper Ways of Disposing Trash</h2>
+
+    <ul>
+        <li>Separate biodegradable, recyclable, residual
+        and hazardous waste.</li>
+
+        <li>Never throw garbage into rivers, canals,
+        streets or public spaces.</li>
+
+        <li>Wash and dry recyclable containers when appropriate.</li>
+
+        <li>Use food scraps and garden waste for composting.</li>
+
+        <li>Keep hazardous waste away from children and pets.</li>
+
+        <li>Follow your local government's waste collection schedule.</li>
+
+        <li>Practice the 5Rs: Refuse, Reduce, Reuse,
+        Repurpose and Recycle.</li>
+    </ul>
+</section>
+
+<section id="quiz">
+    <h2>Test Your Knowledge!</h2>
+    <p>Where should you properly dispose of a banana peel?</p>
+
+    <div class="quiz">
+        <button onclick="checkAnswer('A')">A. Recyclable</button>
+        <button onclick="checkAnswer('B')">B. Biodegradable</button>
+        <button onclick="checkAnswer('C')">C. Hazardous</button>
+        <button onclick="checkAnswer('D')">D. Residual</button>
+
+        <p id="result"></p>
+    </div>
+</section>
+
+<footer>
+    <h3>🌍 TrashSmart</h3>
+    <p>Clean surroundings, healthy communities, better future.</p>
+    <p>© 2026 TrashSmart | Environmental Awareness Website</p>
+</footer>
+
+<script>
+function checkAnswer(answer) {
+    let result = document.getElementById("result");
+
+    if (answer === "B") {
+        result.innerHTML = "✅ Correct! Banana peels are biodegradable.";
+        result.style.color = "green";
+    } else {
+        result.innerHTML = "❌ Not quite! Try again. Banana peels naturally decompose.";
+        result.style.color = "red";
+    }
+}
+</script>
+
+</body>
+</html>
+
+ 
+       
